@@ -43,7 +43,7 @@ const productHot = document.getElementById('product-hot');
 const productLaptop = document.getElementById('product-laptop');
 const productDienThoai = document.getElementById('product-dienthoai');
 if (productHot) {
-    fetch(`http://localhost:3000/products`)
+    fetch(`https://my-json-server.typicode.com/baobaobao123123/backenddbJson/products`)
         .then(response => response.json())
         .then(data => {
             console.log(data);
@@ -83,7 +83,7 @@ const searchInput = document.getElementById('search-input');
 const sortPrice = document.getElementById('sort-price');
 let allProductsData = [];
 if (productAll) {
-    fetch(`http://localhost:3000/products`)
+    fetch(`https://my-json-server.typicode.com/baobaobao123123/backenddbJson/products`)
         .then(response => response.json())
         .then(data => {
             console.log(data);

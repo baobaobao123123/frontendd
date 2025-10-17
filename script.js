@@ -35,7 +35,7 @@ class Course {
 
 // Show dữ liệu khóa học
 function courseList() {
-  fetch('https://github.com/baobaobao123123/backenddbJson')
+  fetch('https://my-json-server.typicode.com/baobaobao123123/backenddbJson/products')
     .then(response => response.json())
     .then(courses => {
       let html = '';
@@ -63,7 +63,7 @@ courseForm.addEventListener('submit', (event) => {
     description: courseDescriptionInput.value,
   };
 
-  fetch('https://github.com/baobaobao123123/backenddbJson', {
+  fetch('https://my-json-server.typicode.com/baobaobao123123/backenddbJson/products', {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
