@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Lor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    </header>
+
+    <main>
+        <div class="controls">
+            <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm">
+            <select id="sort-price">
+                <option value="">Sắp xếp theo giá</option>
+                <option value="asc">Giá tăng dần</option>
+                <option value="desc">Giá giảm dần</option>
+            </select>
+        </div>
+
+        <div class="filter">
+            <button data-category="" class="active">Tất cả</button>
+            <button data-category="điện thoại">Điện thoại</button>
+            <button data-category="laptop">Laptop</button>
+        </div>
+
+        <div id="all-product" class="product-container"></div>
+    </main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Cột 1: Giới thiệu -->
+    <div class="footer-col">
+      <h3>Về Chúng Tôi</h3>
+      <p>Shop Công Nghệ chuyên cung cấp các sản phẩm laptop, điện thoại, tablet và phụ kiện chính hãng. Cam kết chất lượng, uy tín và giá tốt nhất thị trường.</p>
+    </div>
+
+    <!-- Cột 2: Hỗ trợ khách hàng -->
+    <div class="footer-col">
+      <h3>Hỗ Trợ Khách Hàng</h3>
+      <ul>
+        <li><a href="#">Hướng dẫn mua hàng</a></li>
+        <li><a href="#">Chính sách đổi trả</a></li>
+        <li><a href="#">Bảo hành & sửa chữa</a></li>
+        <li><a href="#">Thanh toán & giao hàng</a></li>
+      </ul>
+    </div>
+
+    <!-- Cột 3: Thông tin liên hệ -->
+    <div class="footer-col">
+      <h3>Liên Hệ</h3>
+      <ul>
+        <li>📍 123 Nguyễn Trãi, Quận 5, TP. Hồ Chí Minh</li>
+        <li>📞 0909 123 456</li>
+        <li>✉️ support@shopcongnghe.vn</li>
+        <li>🕒 Làm việc: 8:00 - 22:00 (T2 - CN)</li>
+      </ul>
+    </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Shop Công Nghệ. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
